@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة ab_sv_shell للغة APL
 
 مكتبة sv_shell للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sv_shell`.
